@@ -1,0 +1,10 @@
+dbt_projects:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      role: ACCOUNTADMIN
+      warehouse: TASTY_BYTES_DBT_WH
+      database: TASTY_BYTES_DBT_DB
+      schema: PUBLIC
+      threads: 8
